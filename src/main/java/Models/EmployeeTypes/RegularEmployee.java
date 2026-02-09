@@ -7,11 +7,13 @@ public class RegularEmployee extends Employee {
     
     private double riceSubsidy;
     private double clothingAllowance;
+    private int leaveCredit;
     
-    public RegularEmployee(String employeeID, String email, String firstName, String lastName, String birthday, String address, String phone, String sss, String tin, String pagibig, String philhealth, String status, String designation, String supervisor, double basicSalary, double riceSubsidy, double clothingAllowance) {
+    public RegularEmployee(String employeeID, String email, String firstName, String lastName, String birthday, String address, String phone, String sss, String tin, String pagibig, String philhealth, String status, String designation, String supervisor, double basicSalary, double riceSubsidy, double clothingAllowance, int leaveCredit) {
         super(employeeID, email, firstName, lastName, birthday, address, phone, sss, tin, pagibig, philhealth, status, designation, supervisor, basicSalary);
         this.riceSubsidy = riceSubsidy;
         this.clothingAllowance = clothingAllowance;
+        this.leaveCredit = leaveCredit;
     }
 
     @Override

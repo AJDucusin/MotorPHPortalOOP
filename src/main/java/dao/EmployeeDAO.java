@@ -1,14 +1,10 @@
 package dao;
 
 import com.opencsv.CSVReader;
-import com.opencsv.CSVWriter;
 import java.io.FileReader;
-import java.io.FileWriter;
-import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import model.Employee;
-import model.IT;
 import utils.FileRegistry;
 
 public class EmployeeDAO {

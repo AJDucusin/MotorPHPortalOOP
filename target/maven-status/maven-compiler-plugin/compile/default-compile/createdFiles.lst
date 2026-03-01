@@ -6,12 +6,17 @@ service\AuthService.class
 model\ContractualEmployee.class
 service\DeductionService.class
 dao\CredentialsDAO.class
+ui\components\HomepageView.class
+utils\ImageRegistry.class
+ui\components\NavigationBar.class
+utils\PortalDimension.class
 service\SalaryCalculator.class
 model\RegularEmployee.class
 service\AttendanceService.class
 model\AttendanceRecord.class
 model\Credentials.class
 model\Employee.class
+ui\MainPage.class
 model\IT.class
 model\ProbationaryEmployee.class
 ui\LoginPage.class

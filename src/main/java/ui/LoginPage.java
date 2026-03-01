@@ -1,6 +1,5 @@
 package ui;
 
-import java.awt.Color;
 import javax.swing.JButton;
 import javax.swing.JFrame;
 import javax.swing.JLabel;
@@ -39,6 +38,7 @@ public class LoginPage extends JFrame {
         loginButton.setBackground(PortalColorPalette.SECONDARY_COLOR.getColor());
         loginButton.setForeground(PortalColorPalette.TEXT_PRIMARY_COLOR.getColor());
         messageLabel.setBounds(100,40,250,30);
+        messageLabel.setForeground(PortalColorPalette.TEXT_PRIMARY_COLOR.getColor());
         
         add(usernameTextField);
         add(passwordTextField);
@@ -56,8 +56,7 @@ public class LoginPage extends JFrame {
         
         if (user != null) {
             dispose();
-            //new PortalPage(user);
-            System.out.println("User login");
+            MainPage homePage = new MainPage(user);
         } else {
             JOptionPane.showMessageDialog(this, "Invalid Credentials");
         }
